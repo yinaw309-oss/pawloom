@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Join the Pawloom Waitlist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="data.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header class="site-header" aria-label="Pawloom header">
+      <a class="brand" href="index.html" aria-label="Pawloom home">
+        <span class="brand-mark">P</span>
+        <span>Pawloom</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="collection.html">First Drop</a>
+        <a href="waitlist.html">Waitlist</a>
+        <a href="cart.html">Cart <span data-cart-count>0</span></a>
+      </nav>
+    </header>
+
+    <main class="waitlist-layout">
+      <section class="waitlist-copy">
+        <p class="eyebrow">Waitlist / Coming Soon</p>
+        <h1>First drop coming soon. Join the waitlist.</h1>
+        <p>
+          Pawloom is a small UK petwear brand for cute, practical dogwear for rainy UK walks.
+          Tell us about your dog and what you&apos;d like to see first.
+        </p>
+      </section>
+
+      <form class="waitlist-form" data-waitlist-form>
+        <label>Name<input name="name" type="text" placeholder="Your name" required /></label>
+        <label>Email<input name="email" type="email" placeholder="you@example.com" required /></label>
+        <label>Dog breed<input name="breed" type="text" placeholder="Pomeranian, Westie..." /></label>
+        <label>
+          Dog size
+          <select name="dogSize">
+            <option>XS</option>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+            <option>Not sure yet</option>
+          </select>
+        </label>
+        <label>
+          Product interest
+          <select name="interest">
+            <option>Rainy Walk Clear Dog Raincoat</option>
+            <option>All-Weather Dog Rain Suit</option>
+            <option>Cosy Knit Leg Warmers</option>
+            <option>Rainy Paw Boots</option>
+            <option>Fun Walk Costume</option>
+            <option>All first drop updates</option>
+          </select>
+        </label>
+        <button class="button button-primary" type="submit">Join the Waitlist</button>
+        <p class="inline-note" data-waitlist-note hidden>Saved in this prototype. No email has been sent yet.</p>
+      </form>
+    </main>
+  </body>
+</html>

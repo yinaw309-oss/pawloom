@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pawloom Checkout Preview</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="data.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header class="site-header" aria-label="Pawloom header">
+      <a class="brand" href="index.html" aria-label="Pawloom home">
+        <span class="brand-mark">P</span>
+        <span>Pawloom</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="collection.html">First Drop</a>
+        <a href="waitlist.html">Waitlist</a>
+        <a href="cart.html">Cart <span data-cart-count>0</span></a>
+      </nav>
+    </header>
+
+    <main class="page-wrap" data-checkout></main>
+  </body>
+</html>
